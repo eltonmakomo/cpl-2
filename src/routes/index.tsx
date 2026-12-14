@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from '@tanstack/react-router';
 import { ArrowUpRight, ArrowRight, ShieldCheck, Check } from 'lucide-react';
-import person from '../assets/packaging-person.png.asset.json';
+import person from '../assets/packaging-person-pastel.png.asset.json';
 import { images, pageHead } from '../lib/cpl-content';
 import { ProductCards, QuoteBanner } from '../components/site';
 export const Route = createFileRoute('/')({ head: () => pageHead('High-performance packaging'), component: Index });
