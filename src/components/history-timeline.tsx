@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowLeft, ArrowRight } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Columns3, LayoutGrid } from 'lucide-react';
 
 export type Milestone = { year: string; text: string };
 
@@ -19,6 +19,7 @@ export function toMilestones(paragraphs: string[]): { intro: string; milestones:
 export function HistoryTimeline({ milestones }: { milestones: Milestone[] }) {
   const track = useRef<HTMLOListElement>(null);
   const [edges, setEdges] = useState({ start: true, end: false });
+  const [view, setView] = useState<'timeline' | 'grid'>('timeline');
 
   useEffect(() => {
     const el = track.current;
@@ -28,7 +29,7 @@ export function HistoryTimeline({ milestones }: { milestones: Milestone[] }) {
     el.addEventListener('scroll', update, { passive: true });
     window.addEventListener('resize', update);
     return () => { el.removeEventListener('scroll', update); window.removeEventListener('resize', update); };
-  }, []);
+  }, [view]);
 
   const move = (dir: 1 | -1) => {
     const el = track.current;
@@ -40,7 +41,11 @@ export function HistoryTimeline({ milestones }: { milestones: Milestone[] }) {
 
   return (
     <div className="history-timeline">
-      <ol ref={track} className="history-track" aria-label="CPL milestones" tabIndex={0}>
+      <div className="history-view-switch" role="group" aria-label="History view">
+        <button type="button" aria-pressed={view === 'timeline'} onClick={() => setView('timeline')}><Columns3 size={16} />Timeline view</button>
+        <button type="button" aria-pressed={view === 'grid'} onClick={() => setView('grid')}><LayoutGrid size={16} />Grid view</button>
+      </div>
+      <ol ref={track} className={view === 'timeline' ? 'history-track' : 'history-grid'} aria-label="CPL milestones" tabIndex={view === 'timeline' ? 0 : undefined}>
         {milestones.map((m) => (
           <li key={m.year} className="history-item">
             <span className="history-year">{m.year}</span>
@@ -48,10 +53,10 @@ export function HistoryTimeline({ milestones }: { milestones: Milestone[] }) {
           </li>
         ))}
       </ol>
-      <div className="history-controls">
+      {view === 'timeline' && <div className="history-controls">
         <button type="button" aria-label="Previous milestones" onClick={() => move(-1)} disabled={edges.start}><ArrowLeft size={18} /></button>
         <button type="button" aria-label="Next milestones" onClick={() => move(1)} disabled={edges.end}><ArrowRight size={18} /></button>
-      </div>
+      </div>}
     </div>
   );
 }

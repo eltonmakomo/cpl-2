@@ -41,7 +41,7 @@ use the editor.
 - Use shared white translucent glass tokens for glass surfaces; keep capability photos lazy with separate copy and number layers and a static image shade for readable text, never a card hover overlay.
 - Use the shared CountUp component for statistic reveals; observe visibility only after mount, animate once, and show final values for reduced motion to preserve SSR and accessible reading.
 - Keep the scroll-triggered navigation treatment in SiteHeader and shared CSS; preserve header height and the same links to avoid content jumps and inconsistent navigation.
-- Render the Our History page's year/description pairs with the shared HistoryTimeline component (horizontal, oldest first, arrow controls, display font for years) so milestone content stays in cpl-content.json.
+- Render Our History once through HistoryTimeline, sharing oldest-first milestone content and display-font years across its timeline and grid views; keep view state local because it only changes presentation.
 - Keep the client logos in equal duplicated groups with linear CSS motion for a seamless loop; expose pause/play and start paused for reduced motion.
 - Rotate only the heritage badge's SVG text, not its center or container; use shared motion state with the icon-only logo control so the badge stays noninteractive and reduced motion is respected.
 - Keep the About photo absolutely fitted inside a stretched grid wrapper so the copy alone sets the side-by-side height; reserve a fixed photo height when stacked on phones.
