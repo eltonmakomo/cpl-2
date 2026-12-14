@@ -79,6 +79,7 @@
 
 :root {
   --heading-ink: oklch(0.285017404 0 0);
+  --heading-muted: oklch(0.64 0 0);
   --radius: 0.625rem;
   --background: oklch(0.992 0.002 90);
   --foreground: oklch(0.245 0.06 265);
@@ -232,3 +233,5 @@ h1, h2, h1 span, h2 span { color: var(--heading-ink); }
 .card-arrow { color: var(--heading-ink); transition: background .25s, color .25s, border-color .25s; }
 .card-arrow svg { transition: transform .25s; }
 @media (hover: hover) { .product-card:hover .card-arrow { background: var(--heading-ink); border-color: var(--heading-ink); color: var(--hero-foreground); } }
+.capabilities h2 { margin-top: 0; }
+.capabilities h2 span { color: var(--heading-muted); }
