@@ -245,7 +245,7 @@ h1, h2, h1 span, h2 span { color: var(--heading-ink); }
 /* Our History: horizontal milestone timeline (reference: big condensed years, divided columns, arrow controls) */
 .history-intro { font-size: 15px; color: var(--muted-foreground); max-width: 620px; }
 .history-timeline { margin-top: 40px; }
-.history-view-switch { display: flex; gap: 4px; width: fit-content; padding: 4px; margin-bottom: 32px; border: 1px solid var(--border); border-radius: 999px; }
+.history-view-switch { display: flex; gap: 4px; width: fit-content; padding: 4px; margin-bottom: 42px; border: 1px solid var(--border); border-radius: 999px; }
 .history-view-switch button { display: flex; align-items: center; gap: 8px; padding: 10px 16px; border: 0; border-radius: 999px; background: transparent; color: var(--heading-ink); font: inherit; font-size: 12px; cursor: pointer; transition: background .2s, color .2s; }
 .history-view-switch button[aria-pressed="true"] { background: var(--heading-ink); color: var(--hero-foreground); }
 .history-view-switch button:focus-visible { outline: 2px solid var(--heading-ink); outline-offset: 3px; }
