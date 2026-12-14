@@ -1,4 +1,5 @@
 # CPL homepage layout
+- [x] Match the About Join Our Team section to the homepage photo-and-glass design; verify desktop, tablet and phone.
 - [x] Round the primary-page banner image corners and verify the finish at every screen size.
 - [x] Inset primary-page banner photography to the shared content width; verified desktop, tablet and phone.
 - [x] Apply the reference split-copy and full-width photo opening to About, Products and Contact, leaving the homepage unchanged; verified desktop, tablet and phone.
