@@ -1,4 +1,5 @@
 # CPL homepage layout
+- [x] Set the Join Our Team photo background, match solution card height, and verify glass copy and button on desktop, tablet and phone.
 - [x] Widen the logos edge to edge and use one icon-only motion control below them, with no badge control; verify all screen sizes.
 - [x] Slowly rotate the heritage badge text, keep CPL still, and verify controls and reduced motion.
 - [x] Add a slow seamless leftward logo loop; verify pause/play, reduced motion and desktop/phone layouts.

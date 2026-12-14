@@ -1,9 +1,10 @@
 import { createFileRoute, Link } from '@tanstack/react-router';
-import { ArrowUpRight, ArrowRight, ShieldCheck, Check } from 'lucide-react';
+import { ArrowUpRight, ArrowRight, ShieldCheck } from 'lucide-react';
 import person from '../assets/packaging-person-pastel.png.asset.json';
 import designOrigination from '../assets/design-origination.webp.asset.json';
 import printLaminate from '../assets/print-laminate.webp.asset.json';
 import convertDeliver from '../assets/convert-deliver.webp.asset.json';
+import teamHandshake from '../assets/team-handshake.jpg.asset.json';
 import { images, pageHead } from '../lib/cpl-content';
 import { ProductCards, QuoteBanner } from '../components/site';
 import { CountUp } from '../components/count-up';
@@ -25,5 +26,5 @@ function Index() {
    { number: '03', title: 'Convert & deliver', description: 'Custom pouches, bags and reel stock, made around your needs.', image: convertDeliver, width: 1601 },
  ].map((card)=><div className="capability-card" key={card.number}><img className="capability-image" src={card.image.url} alt="" loading="lazy" width={card.width} height={1920}/><span className="step">{card.number}</span><div className="capability-copy"><h3>{card.title}</h3><p>{card.description}</p></div></div>)}</div><Link to="/$" params={{_splat:'infrastructure'}} className="text-link">Explore our capabilities <ArrowRight size={18}/></Link></section>
  <section className="news-section container"><div className="section-heading"><div><span className="eyebrow">WHAT’S HAPPENING AT CPL</span><h2>Inside the packaging.</h2></div><Link to="/$" params={{_splat:'news'}} className="text-link">All news & insights <ArrowUpRight size={18}/></Link></div><div className="news-grid"><Link to="/$" params={{_splat:'commitment-to-service-excellence'}}><span>14 FEBRUARY 2018 · COMPANY NEWS</span><h3>Commitment to service excellence</h3><p>Our number one goal is customer satisfaction through the best quality products and packaging solutions.</p><ArrowUpRight/></Link><Link to="/$" params={{_splat:'naqa-awards'}}><span>2 FEBRUARY 2018 · ACHIEVEMENTS</span><h3>Celebrating quality at the NAQA Awards</h3><p>CPL won 1st Runner-Up Product of the Year (SME) at the 2017 National Quality Awards.</p><ArrowUpRight/></Link></div></section>
- <section className="careers container"><Check size={24}/><div><h3>Great packaging starts with great people.</h3><p>Join our diverse team and unwrap your talent.</p></div><Link to="/contact" className="text-link">Join our team <ArrowUpRight size={18}/></Link></section><QuoteBanner/></main>;
+ <section className="careers container" aria-labelledby="careers-heading"><img className="careers-image" src={teamHandshake.url} alt="" loading="lazy" width="1920" height="1280"/><div className="careers-content"><div className="careers-copy"><h3 id="careers-heading">Great packaging starts with great people.</h3><p>Join our diverse team and unwrap your talent.</p></div><Link to="/contact" className="button careers-button">Join our team <ArrowUpRight size={18}/></Link></div></section><QuoteBanner/></main>;
 }
