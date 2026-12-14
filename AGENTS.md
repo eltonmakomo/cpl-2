@@ -40,3 +40,5 @@ use the editor.
 - Use the shared CountUp component for statistic reveals; observe visibility only after mount, animate once, and show final values for reduced motion to preserve SSR and accessible reading.
 - Keep the scroll-triggered navigation treatment in SiteHeader and shared CSS; preserve header height and the same links to avoid content jumps and inconsistent navigation.
 - Render the Our History page's year/description pairs with the shared HistoryTimeline component (horizontal, oldest first, arrow controls, display font for years) so milestone content stays in cpl-content.json.
+- Keep the client logos in equal duplicated groups with linear CSS motion for a seamless loop; expose pause/play and start paused for reduced motion.
+- Rotate only the heritage badge's SVG text, not its center or container; make the badge a pause/play control and respect reduced motion on mount.

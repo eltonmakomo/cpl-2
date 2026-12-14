@@ -1,4 +1,6 @@
 # CPL homepage layout
+- [x] Slowly rotate the heritage badge text, keep CPL still, and verify controls and reduced motion.
+- [x] Add a slow seamless leftward logo loop; verify pause/play, reduced motion and desktop/phone layouts.
 - [x] Use the supplied capability photos with separate glass copy panels and number badges; verify desktop, tablet and phone.
 - [x] Remove the original opening section and promote the next section.
 - [x] Match the two-card reference with a 10px gap, a wider image card, and circular “Proudly Zimbabwean. Since 1959.” text.
