@@ -36,7 +36,7 @@ export function PageIntro({
         </a>
       </div>
     </div>
-    <div className="page-intro-media">
+    <div className="container page-intro-media">
       <img src={image.url} alt={imageAlt} width={imageWidth} height={imageHeight} loading="eager" fetchPriority="high" decoding="async"/>
     </div>
   </section>;

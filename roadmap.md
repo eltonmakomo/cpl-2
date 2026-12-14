@@ -1,4 +1,6 @@
 # CPL homepage layout
+- [x] Round the primary-page banner image corners and verify the finish at every screen size.
+- [x] Inset primary-page banner photography to the shared content width; verified desktop, tablet and phone.
 - [x] Apply the reference split-copy and full-width photo opening to About, Products and Contact, leaving the homepage unchanged; verified desktop, tablet and phone.
 - [x] Standardise section spacing and match careers/quote banner insets across all 46 pages; checked desktop, tablet and phone.
 - [x] Set the Join Our Team photo background, match solution card height, and verify glass copy and button on desktop, tablet and phone.
