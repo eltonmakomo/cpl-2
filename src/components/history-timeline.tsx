@@ -41,10 +41,10 @@ export function HistoryTimeline({ milestones }: { milestones: Milestone[] }) {
 
   return (
     <div className="history-timeline">
-      <div className="history-view-switch" role="group" aria-label="History view">
+      <div className="container"><div className="history-view-switch" role="group" aria-label="History view">
         <button type="button" aria-pressed={view === 'timeline'} onClick={() => setView('timeline')}><Columns3 size={16} />Timeline view</button>
         <button type="button" aria-pressed={view === 'grid'} onClick={() => setView('grid')}><LayoutGrid size={16} />Grid view</button>
-      </div>
+      </div></div>
       <ol ref={track} className={view === 'timeline' ? 'history-track' : 'history-grid'} aria-label="CPL milestones" tabIndex={view === 'timeline' ? 0 : undefined}>
         {milestones.map((m) => (
           <li key={m.year} className="history-item">
@@ -53,7 +53,7 @@ export function HistoryTimeline({ milestones }: { milestones: Milestone[] }) {
           </li>
         ))}
       </ol>
-      {view === 'timeline' && <div className="history-controls">
+      {view === 'timeline' && <div className="container history-controls">
         <button type="button" aria-label="Previous milestones" onClick={() => move(-1)} disabled={edges.start}><ArrowLeft size={18} /></button>
         <button type="button" aria-label="Next milestones" onClick={() => move(1)} disabled={edges.end}><ArrowRight size={18} /></button>
       </div>}
