@@ -38,3 +38,4 @@ use the editor.
 - Keep the homepage’s two-card hero and its circular heritage badge in the index route, with shared CSS controlling the gap and card proportions so the layout stays consistent across screen sizes.
 - Use the shared CountUp component for statistic reveals; observe visibility only after mount, animate once, and show final values for reduced motion to preserve SSR and accessible reading.
 - Keep the scroll-triggered navigation treatment in SiteHeader and shared CSS; preserve header height and the same links to avoid content jumps and inconsistent navigation.
+- Render the Our History page's year/description pairs with the shared HistoryTimeline component (horizontal, oldest first, arrow controls, display font for years) so milestone content stays in cpl-content.json.
