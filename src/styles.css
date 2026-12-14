@@ -192,13 +192,16 @@ a { text-decoration: none; color: inherit; } button,a { -webkit-tap-highlight-co
 .heritage-badge svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: currentColor; font-size: 9px; font-weight: 700; }
 .heritage-badge > span { font-size: 19px; font-weight: 900; letter-spacing: -1px; }
 h1, h2, h1 span, h2 span { color: var(--heading-ink); }
-.capability-grid > div { border-radius: 14px; padding: 24px; transition: background-color .2s, color .2s; }
-.capability-grid > div p { transition: color .2s; }
-@media (hover: hover) {
-  .capability-grid > div:hover { background: var(--hero); color: var(--hero-foreground); }
-  .capability-grid > div:hover p { color: var(--hero-foreground); }
-  .capability-grid > div:hover .step { color: var(--accent-foreground); }
-}
+.capabilities { --capability-glass: oklch(0.205 0.065 265 / 80%); --capability-glass-border: oklch(0.98 0.008 90 / 28%); }
+.capability-grid > .capability-card { position: relative; isolation: isolate; min-width: 0; min-height: 410px; border-radius: 18px; padding: 18px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; background: var(--hero); color: var(--hero-foreground); }
+.capability-image { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+.capability-card::before { content: ''; position: absolute; inset: 0; z-index: -1; background: var(--hero); opacity: 0; transition: opacity .25s; }
+.capability-copy, .capability-card .step { background: var(--capability-glass); border: 1px solid var(--capability-glass-border); backdrop-filter: blur(16px); box-shadow: var(--shadow-soft); }
+.capability-copy { padding: 22px 20px; border-radius: 14px; }
+.capability-grid .capability-copy h3 { font-size: clamp(17px, 1.6vw, 21px); color: var(--hero-foreground); }
+.capability-grid .capability-copy p { color: var(--hero-foreground); font-size: 12px; line-height: 1.65; }
+.capability-card .step { width: 48px; height: 48px; margin: 0; color: var(--hero-foreground); font-size: 14px; font-weight: 700; }
+@media (hover: hover) { .capability-card:hover::before { opacity: .88; } }
 /* Preserve charcoal on light surfaces; navy sections require light heading ink. */
 :is(.page-intro, .about-section, .hero) :is(h1, h2, h1 span, h2 span) { color: var(--hero-foreground); }
 
@@ -235,3 +238,6 @@ h1, h2, h1 span, h2 span { color: var(--heading-ink); }
 @media (hover: hover) { .product-card:hover .card-arrow { background: var(--heading-ink); border-color: var(--heading-ink); color: var(--hero-foreground); } }
 .capabilities h2 { margin-top: 0; }
 .capabilities h2 span { color: var(--heading-muted); }
+.capabilities .capability-grid { gap: 20px; }
+@media (min-width: 641px) and (max-width: 1000px) { .capability-grid > .capability-card { min-height: 380px; padding: 12px; } .capability-copy { padding: 18px 14px; } }
+@media (max-width: 640px) { .capability-grid > .capability-card { min-height: 420px; } }
