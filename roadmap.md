@@ -9,3 +9,4 @@
 - [x] Match the navigation on scroll to the compact white pill reference and verify links and return-to-top behavior.
 - [x] Match the active-page indicator colour before and after scrolling.
 - [x] Remove the divider beneath the navigation while keeping its other styling intact.
+- [x] Use the scrolled navigation's dark pill as the active-page indicator before scrolling too.
