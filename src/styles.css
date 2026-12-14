@@ -170,6 +170,10 @@ a { text-decoration: none; color: inherit; } button,a { -webkit-tap-highlight-co
 .feature-copy h1 { font-size: clamp(32px,3.4vw,44px); line-height: 1.12; margin-top: 25px; letter-spacing: -1.6px; }
 .feature-copy p { font-size: 12px; max-width: 340px; margin-top: 21px; margin-bottom: 23px; color: var(--accent-foreground); }
 .feature-copy .button { border-radius: 999px; gap: 15px; padding: 13px 20px; white-space: normal; }
+.feature-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 20px; max-width: 100%; }
+.feature-secondary { display: inline-flex; align-items: center; gap: 12px; padding-block: 10px; font-size: 11px; font-weight: 500; }
+.feature-actions svg { flex-shrink: 0; }
+.feature-secondary:hover { text-decoration: underline; text-underline-offset: 4px; }
 .feature-caption { display: flex; align-items: center; gap: 9px; margin-top: auto; padding-top: 40px; font-size: 9px; }
 .small-line { width: 24px; height: 1px; background: var(--foreground); }
 .feature-photo { position: relative; min-width: 0; overflow: hidden; border-radius: 14px; }
