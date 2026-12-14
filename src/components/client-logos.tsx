@@ -1,17 +1,8 @@
-import { useEffect, useState } from 'react';
 import { Pause, Play } from 'lucide-react';
 
-export function ClientLogos({ logos }: { logos: [string, string][] }) {
-  const [playing, setPlaying] = useState(false);
-  useEffect(() => {
-    const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
-    setPlaying(!preference.matches);
-    const update = () => setPlaying(!preference.matches);
-    preference.addEventListener('change', update);
-    return () => preference.removeEventListener('change', update);
-  }, []);
+export function ClientLogos({ logos, playing, onToggle }: { logos: [string, string][]; playing: boolean; onToggle: () => void }) {
 
-  return <section className="clients container" aria-label="Client brands">
+  return <section className="clients" aria-label="Client brands">
     <p>THE BRANDS YOU KNOW. THE PACKAGING WE MAKE.</p>
     <div className="client-logos">
       <div className="client-logo-track" data-testid="client-logo-track" data-playing={playing}>
@@ -20,9 +11,8 @@ export function ClientLogos({ logos }: { logos: [string, string][] }) {
         </div>)}
       </div>
     </div>
-    <button className="client-logo-toggle" type="button" onClick={() => setPlaying((current) => !current)}>
-      {playing ? <Pause size={12} aria-hidden="true" /> : <Play size={12} aria-hidden="true" />}
-      {playing ? 'Pause logos' : 'Play logos'}
+    <button className="client-logo-toggle" type="button" aria-label={playing ? 'Pause logos' : 'Play logos'} title={playing ? 'Pause animations' : 'Play animations'} onClick={onToggle}>
+      {playing ? <Pause size={16} aria-hidden="true" /> : <Play size={16} aria-hidden="true" />}
     </button>
   </section>;
 }

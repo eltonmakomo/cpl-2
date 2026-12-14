@@ -1,4 +1,5 @@
 # CPL homepage layout
+- [x] Widen the logos edge to edge and use one icon-only motion control below them, with no badge control; verify all screen sizes.
 - [x] Slowly rotate the heritage badge text, keep CPL still, and verify controls and reduced motion.
 - [x] Add a slow seamless leftward logo loop; verify pause/play, reduced motion and desktop/phone layouts.
 - [x] Use the supplied capability photos with separate glass copy panels and number badges; verify desktop, tablet and phone.
