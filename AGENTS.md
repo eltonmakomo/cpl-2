@@ -36,3 +36,5 @@ use the editor.
 - Use the heading ink token on light surfaces and the hero foreground token for H1/H2 and their spans in navy sections, so heading contrast stays WCAG AA compliant without changing section backgrounds.
 - Contact and quote actions open the published CPL sales email; do not add a submission form without durable delivery and owner notifications.
 - Keep the homepage’s two-card hero and its circular heritage badge in the index route, with shared CSS controlling the gap and card proportions so the layout stays consistent across screen sizes.
+- Use the shared CountUp component for statistic reveals; observe visibility only after mount, animate once, and show final values for reduced motion to preserve SSR and accessible reading.
+- Keep the scroll-triggered navigation treatment in SiteHeader and shared CSS; preserve header height and the same links to avoid content jumps and inconsistent navigation.

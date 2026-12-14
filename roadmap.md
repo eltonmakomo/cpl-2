@@ -5,3 +5,5 @@
 - [x] Verify H1/H2 contrast on all 46 pages at desktop and phone sizes and correct failing dark-background combinations.
 - [x] Update the banner photo with a light grey background and pastel sweater; check desktop/phone image loading.
 - [x] Give all three capability cards a full navy-blue fill on hover and verify the effect.
+- [x] Animate the three statistics from zero and verify desktop, phone, and reduced motion.
+- [x] Match the navigation on scroll to the compact white pill reference and verify links and return-to-top behavior.
