@@ -227,3 +227,8 @@ h1, h2, h1 span, h2 span { color: var(--heading-ink); }
 .history-controls button:disabled { opacity: .3; cursor: default; }
 @media (max-width: 1000px) { .history-track { grid-auto-columns: calc(100% / 2.3); } .history-year { font-size: 92px; } }
 @media (max-width: 640px) { .history-track { grid-auto-columns: 82%; } .history-item { padding: 6px 20px 10px; } .history-year { font-size: 76px; } .history-item p { font-size: 12px; } }
+
+/* Product card arrow: fills charcoal with a light arrow when the card is hovered */
+.card-arrow { color: var(--heading-ink); transition: background .25s, color .25s, border-color .25s; }
+.card-arrow svg { transition: transform .25s; }
+@media (hover: hover) { .product-card:hover .card-arrow { background: var(--heading-ink); border-color: var(--heading-ink); color: var(--hero-foreground); } }

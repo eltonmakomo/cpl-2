@@ -11,3 +11,4 @@
 - [x] Remove the divider beneath the navigation while keeping its other styling intact.
 - [x] Use the scrolled navigation's dark pill as the active-page indicator before scrolling too.
 - [x] Show Our History milestones as a horizontal year timeline matching the Easol reference, checked on desktop, tablet and phone.
+- [x] Fill the product card arrow button charcoal on card hover.
