@@ -32,6 +32,7 @@ use the editor.
 ## CPL site architecture
 - Keep the shared header and footer in the root layout via `src/components/site.tsx` so navigation stays consistent on every page.
 - The fixed imported legacy page set lives in `src/lib/cpl-content.json`, with asset URLs resolved from saved CDN pointers; use the splat route for supporting legacy pages and explicit routes for primary navigation.
+- Use the shared PageIntro component on About, Products and Contact for the light split-copy opening and full-width photograph; keep the homepage's separate two-card hero unchanged.
 - Keep the brand palette, typography and presentation styles in semantic tokens and shared CSS in `src/styles.css` so the visual system is consistent.
 - Use shared responsive section-space and panel-inset tokens for page sections and inset banners; keep compact controls and nested cards on their own scale so layout spacing stays consistent without flattening the design.
 - Use the heading ink token on light surfaces and the hero foreground token for H1/H2 and their spans in navy sections, so heading contrast stays WCAG AA compliant without changing section backgrounds.
