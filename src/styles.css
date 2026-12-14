@@ -80,7 +80,7 @@
 :root {
   --heading-ink: oklch(0.285017404 0 0);
   --heading-muted: oklch(0.64 0 0);
-  --profile-image-shade: color-mix(in oklab, var(--hero) 16%, transparent);
+  --profile-image-shade: color-mix(in oklab, var(--hero) 10%, transparent);
   --profile-glass: oklch(1 0 0 / 16%);
   --radius: 0.625rem;
   --background: oklch(0.992 0.002 90);
@@ -235,6 +235,9 @@ h1, h2, h1 span, h2 span { color: var(--heading-ink); }
   .sales-team .news-grid > div:hover { background: var(--heading-ink); border-color: var(--heading-ink); color: var(--hero-foreground); }
   .sales-team .news-grid > div:hover :is(span, h3, a, p) { color: var(--hero-foreground); }
 }
+.info-links .text-link { transition: background-color 200ms ease, border-color 200ms ease, color 200ms ease; }
+.info-links .text-link:focus-visible { background: var(--heading-ink); border-color: var(--heading-ink); color: var(--hero-foreground); }
+@media (hover: hover) { .info-links .text-link:hover { background: var(--heading-ink); border-color: var(--heading-ink); color: var(--hero-foreground); } }
 @media(prefers-reduced-motion:reduce) { *,*::before,*::after { transition: none !important; scroll-behavior: auto !important; } }
 @media (min-width:641px) and (max-width:1000px) { .capabilities h2 { font-size: 4vw; } }
 

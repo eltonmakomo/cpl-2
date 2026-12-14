@@ -1,4 +1,5 @@
 # CPL homepage layout
+- [x] Set Corporate Profile photo overlay to 10% and add charcoal hover to page-link tiles; verified hover, keyboard focus, navigation and mobile layout.
 - [x] Set Corporate Profile photo overlay to 16%; verified desktop, tablet and phone.
 - [x] Apply the corporate profile photo-and-glass layout and mission/vision hover fills; verified desktop, tablet and phone.
 - [x] Match the About Join Our Team section to the homepage photo-and-glass design; verify desktop, tablet and phone.
