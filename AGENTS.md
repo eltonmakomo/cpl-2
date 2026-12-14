@@ -46,3 +46,4 @@ use the editor.
 - Rotate only the heritage badge's SVG text, not its center or container; use shared motion state with the icon-only logo control so the badge stays noninteractive and reduced motion is respected.
 - Keep the About photo absolutely fitted inside a stretched grid wrapper so the copy alone sets the side-by-side height; reserve a fixed photo height when stacked on phones.
 - Use the shared solution-card height token for capability cards and the careers photo section, with lazy background imagery and shared glass tokens for careers copy and CTA so sizing and finish stay consistent.
+- Render Corporate Profile through its dedicated presentation component using the preserved legacy text and shared glass/colour tokens, so its photo and statement cards do not affect other legacy pages.

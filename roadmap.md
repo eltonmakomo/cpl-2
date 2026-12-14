@@ -1,4 +1,5 @@
 # CPL homepage layout
+- [x] Apply the corporate profile photo-and-glass layout and mission/vision hover fills; verified desktop, tablet and phone.
 - [x] Match the About Join Our Team section to the homepage photo-and-glass design; verify desktop, tablet and phone.
 - [x] Round the primary-page banner image corners and verify the finish at every screen size.
 - [x] Inset primary-page banner photography to the shared content width; verified desktop, tablet and phone.
