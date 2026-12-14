@@ -255,6 +255,11 @@ h1, h2, h1 span, h2 span { color: var(--heading-ink); }
 .history-track { list-style: none; margin: 0; padding: 0; display: grid; grid-auto-flow: column; grid-auto-columns: calc(100% / 3.4); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
 .history-track::-webkit-scrollbar { display: none; }
 .history-track:focus-visible { outline: 2px solid var(--heading-ink); outline-offset: 4px; }
+.history-track { animation: history-timeline-reveal 220ms ease-out; }
+.history-grid { animation: history-grid-reveal 220ms ease-out; }
+@keyframes history-timeline-reveal { from { opacity: .65; } to { opacity: 1; } }
+@keyframes history-grid-reveal { from { opacity: .65; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .history-track, .history-grid { animation: none; } }
 .history-item { scroll-snap-align: start; padding: 10px 34px 14px; border-left: 1px solid var(--heading-ink); text-align: center; min-width: 0; }
 .history-item:first-child { border-left: 0; }
 .history-year { display: block; font-family: var(--font-display); font-size: 112px; line-height: 1.05; letter-spacing: -2px; color: var(--heading-ink); }
