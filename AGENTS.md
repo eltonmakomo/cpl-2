@@ -42,3 +42,4 @@ use the editor.
 - Render the Our History page's year/description pairs with the shared HistoryTimeline component (horizontal, oldest first, arrow controls, display font for years) so milestone content stays in cpl-content.json.
 - Keep the client logos in equal duplicated groups with linear CSS motion for a seamless loop; expose pause/play and start paused for reduced motion.
 - Rotate only the heritage badge's SVG text, not its center or container; make the badge a pause/play control and respect reduced motion on mount.
+- Keep the About photo absolutely fitted inside a stretched grid wrapper so the copy alone sets the side-by-side height; reserve a fixed photo height when stacked on phones.
